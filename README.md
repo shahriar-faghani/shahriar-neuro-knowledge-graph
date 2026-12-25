@@ -1,11 +1,14 @@
 # Shahriar Neuro Knowledge Graph
 
-An interactive, disease-centered neuroradiology knowledge map. This static edition includes disease-level educational summaries and omits personal case/session history, responses and scores.
+A growing, disease-centered educational reference for neuroradiology. It contains imaging patterns, anatomy, mechanisms, differential diagnosis, next investigations, memorable imaging pearls, and references. Personal quiz histories, responses, confidence ratings, scores, and patient identifiers are excluded.
 
-## GitHub Pages
-1. Create a dedicated GitHub repository (e.g. shahriar-neuroatlas).
-2. Upload index.html, cases.json, logo.png, and .nojekyll to its main branch root.
-3. Open Settings → Pages. Choose Deploy from a branch, then main and / (root), and Save.
-4. GitHub will publish the project at its Pages URL. Public Pages are accessible to anyone; choose repository and hosting visibility according to your plan and preference.
+## Website
+The static website is designed for GitHub Pages. Its source of truth is `cases.json` on the `main` branch. It loads locally from the repository and does not use a ChatGPT-hosted backend or require an account to browse.
 
-The live learning atlas remains separate. To refresh this read-only edition, replace cases.json with the new disease-only export. Each item uses a stable ID. Do not copy session histories or credentials into public Git commits.
+## Local development
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
+
+## Updating the knowledge graph
+Edit `cases.json` using stable disease IDs and preserve existing content and references. Commit changes to `main` to update the published site. Never include private case/session histories, patient information, or credentials in this public repository.
+
+This is an educational reference, not a substitute for clinical judgment.
