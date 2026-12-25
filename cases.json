@@ -1,0 +1,461 @@
+[
+  {
+    "id": "vagal-schwannoma",
+    "name": "Vagal schwannoma",
+    "domain": "Head & neck",
+    "family": "Carotid space & nerves",
+    "pattern": "Slow-growing carotid-space mass; often separates the internal carotid artery from the internal jugular vein.",
+    "anatomy": "Vagus nerve, within carotid sheath.",
+    "mechanism": "Benign Schwann-cell tumor of CN X.",
+    "mimics": "Carotid body paraganglioma (ICA/ECA splaying); vagal paraganglioma (marked vascularity); sympathetic-chain schwannoma (usually displaces vessels together).",
+    "next": "Contrast MRI and vascular mapping; assess skull-base extension and vocal cord function.",
+    "pearl": "Follow the nerve compartment and displacement pattern, not enhancement alone.",
+    "references": []
+  },
+  {
+    "id": "tentorial-davf",
+    "name": "Tentorial dural AV fistula",
+    "domain": "Adult brain",
+    "family": "Vascular & venous",
+    "pattern": "Bilateral thalamic edema with dilated deep veins or abnormal venous flow; arterial imaging may be subtle.",
+    "anatomy": "Tentorial dura, deep cerebral veins and straight sinus.",
+    "mechanism": "Arteriovenous shunting with retrograde venous hypertension and impaired deep venous drainage.",
+    "mimics": "Deep venous thrombosis; artery of Percheron infarction; encephalitis; infiltrative neoplasm.",
+    "next": "Catheter angiography to define arterial feeders, fistulous point, venous drainage and risk.",
+    "pearl": "Bilateral thalamic vasogenic edema can be a venous drainage problem, not an arterial infarct.",
+    "references": []
+  },
+  {
+    "id": "elst",
+    "name": "Endolymphatic sac tumor",
+    "domain": "Head & neck",
+    "family": "Temporal bone",
+    "pattern": "Retrolabyrinthine destructive posterior petrous lesion with residual bone spicules, intrinsic T1-bright foci and striking enhancement.",
+    "anatomy": "Vestibular aqueduct / endolymphatic sac posterior to labyrinth.",
+    "mechanism": "Locally destructive hypervascular epithelial tumor; consider VHL syndrome. T1-bright foci may be blood or protein.",
+    "mimics": "Jugular paraganglioma (jugular foramen epicenter); RCC metastasis; cholesterol granuloma (little internal enhancement).",
+    "next": "Dedicated temporal bone CT/MRI, audiology, VHL counseling and staging; assess otic capsule, facial canal and venous sinus.",
+    "pearl": "Epicenter at the vestibular aqueduct distinguishes ELST from a jugular paraganglioma.",
+    "references": []
+  },
+  {
+    "id": "mlc",
+    "name": "Megalencephalic leukoencephalopathy (Van der Knaap)",
+    "domain": "Pediatric brain",
+    "family": "Genetic & metabolic",
+    "pattern": "Diffuse swollen cerebral white matter with anterior temporal and sometimes frontoparietal subcortical cysts.",
+    "anatomy": "Subcortical white matter; relative sparing of many deep structures.",
+    "mechanism": "MLC1 or HEPACAM-related glial ion/water homeostasis disturbance.",
+    "mimics": "Vanishing white matter (rarefaction rather than discrete temporal cysts); Canavan disease; Alexander disease.",
+    "next": "Genetic evaluation; correlate macrocephaly and motor course.",
+    "pearl": "Macrocephaly + swollen white matter + anterior temporal cysts.",
+    "references": []
+  },
+  {
+    "id": "ventral-cord",
+    "name": "Idiopathic ventral cord herniation",
+    "domain": "Spine",
+    "family": "Intradural & CSF flow",
+    "pattern": "Ventral thoracic cord kink; absent ventral CSF cleft; cord extends toward or through ventral dural contour with dorsal CSF preserved.",
+    "anatomy": "Typically mid-thoracic ventral dura.",
+    "mechanism": "Herniation through a ventral dural defect or duplicated dura, causing tethering and myelopathy.",
+    "mimics": "Dorsal arachnoid web (sharp dorsal indentation/scalpel sign, ventral CSF often preserved); arachnoid cyst.",
+    "next": "High-resolution T2 MRI and selected CT myelography; surgical referral for progressive deficits.",
+    "pearl": "Check ventral CSF cleft and cord contour rather than assuming every anteriorly displaced cord is a web.",
+    "references": [
+      {
+        "title": "AJNR: dorsal arachnoid web and scalpel sign",
+        "url": "https://www.ajnr.org/content/34/5/1104"
+      }
+    ]
+  },
+  {
+    "id": "caa-ri",
+    "name": "CAA-related inflammation",
+    "domain": "Adult brain",
+    "family": "Inflammatory & immune",
+    "pattern": "Asymmetric vasogenic corticosubcortical edema, lobar microbleeds, cortical superficial siderosis and patchy leptomeningeal enhancement.",
+    "anatomy": "Cortical and leptomeningeal small vessels.",
+    "mechanism": "Inflammation directed against vascular amyloid-β; ABRA denotes angiodestructive vasculitis on pathology.",
+    "mimics": "PRES; RCVS; primary CNS vasculitis; infiltrative glioma; PML.",
+    "next": "Evaluate clinicoradiologic criteria, exclude infection/neoplasm; neurology consultation; biopsy if atypical or unresolved.",
+    "pearl": "The strictly lobar hemorrhagic signature is the clue to the cause of edema.",
+    "references": [
+      {
+        "title": "International CAA/WSO scientific statement",
+        "url": "https://journals.sagepub.com/doi/10.1177/17474930251365861"
+      }
+    ]
+  },
+  {
+    "id": "acc",
+    "name": "Adenoid cystic carcinoma",
+    "domain": "Head & neck",
+    "family": "Salivary & sinonasal",
+    "pattern": "Infiltrative salivary or minor salivary tumor with disproportionate perineural tumor spread.",
+    "anatomy": "Named cranial nerve pathways including V2/V3, pterygopalatine fossa, foramina rotundum/ovale and skull base.",
+    "mechanism": "Malignant epithelial/myoepithelial neoplasm with propensity for perineural invasion and late metastases.",
+    "mimics": "SCC; mucoepidermoid carcinoma; lymphoma; inflammatory neuritis.",
+    "next": "Contrast fat-suppressed MRI along entire nerve pathway; tissue diagnosis and staging.",
+    "pearl": "Trace nerves back to Meckel cave and cavernous sinus; inspect denervation changes.",
+    "references": []
+  },
+  {
+    "id": "cvf",
+    "name": "CSF-venous fistula / SIH",
+    "domain": "Spine",
+    "family": "Intradural & CSF flow",
+    "pattern": "Brain sag, smooth pachymeningeal enhancement, venous engorgement; no extradural spinal collection. Early paraspinal venous opacification on decubitus dynamic myelography.",
+    "anatomy": "Nerve root sleeve, radicular/paraspinal veins and azygos system.",
+    "mechanism": "Direct CSF drainage to venous circulation without intervening epidural collection.",
+    "mimics": "Ventral dural tear; leaking diverticulum; Chiari I; expected delayed venous contrast resorption.",
+    "next": "Lateral decubitus CT myelography or DSM; targeted management with multidisciplinary selection of embolization, ligation or patching.",
+    "pearl": "SLEC-negative SIH should prompt consideration of a CSF-venous fistula.",
+    "references": [
+      {
+        "title": "JNNP: multidisciplinary SIH consensus guideline",
+        "url": "https://jnnp.bmj.com/content/early/2023/05/04/jnnp-2023-331166"
+      }
+    ]
+  },
+  {
+    "id": "moyamoya",
+    "name": "Moyamoya angiopathy",
+    "domain": "Adult brain",
+    "family": "Vascular & venous",
+    "pattern": "Progressive terminal ICA and proximal ACA/MCA stenosis with basal collateral vessels; ivy sign may reflect slow leptomeningeal flow.",
+    "anatomy": "Circle of Willis, deep perforator collaterals and transdural pathways.",
+    "mechanism": "Progressive steno-occlusive arteriopathy; distinguish primary disease from secondary syndromic causes.",
+    "mimics": "Intracranial atherosclerosis; vasculitis; dissection; secondary moyamoya syndrome.",
+    "next": "CTA/MRA, DSA and perfusion/cerebrovascular reserve; evaluate secondary causes.",
+    "pearl": "The basal collateral network plus terminal ICA pattern matters.",
+    "references": []
+  },
+  {
+    "id": "hypoglossal-schwannoma",
+    "name": "Hypoglossal schwannoma",
+    "domain": "Head & neck",
+    "family": "Carotid space & nerves",
+    "pattern": "Enhancing mass at hypoglossal canal with smooth expansion; ipsilateral hemiglossal denervation may be present.",
+    "anatomy": "CN XII, hypoglossal canal, upper carotid space.",
+    "mechanism": "Benign Schwann-cell neoplasm.",
+    "mimics": "Jugular foramen schwannoma; paraganglioma; metastasis; meningioma.",
+    "next": "High-resolution skull-base CT/MRI and CN XII assessment.",
+    "pearl": "Localize to hypoglossal canal and look for tongue atrophy.",
+    "references": []
+  },
+  {
+    "id": "ependymoma",
+    "name": "Posterior fossa ependymoma",
+    "domain": "Pediatric brain",
+    "family": "Neoplasms",
+    "pattern": "Fourth ventricular tumor with plastic extension through foramina of Luschka and/or Magendie; heterogeneous signal, possible calcification.",
+    "anatomy": "Fourth ventricle and floor, cerebellopontine angle / cisterna magna extensions.",
+    "mechanism": "Ependymal neoplasm; molecular posterior fossa groups include PFA and PFB. Age and imaging suggest but do not establish subgroup.",
+    "mimics": "Medulloblastoma (often stronger restriction); AT/RT; choroid plexus tumor.",
+    "next": "Contrast brain and whole-spine MRI staging; pathology and molecular classification.",
+    "pearl": "Plastic transforaminal growth is the key posterior fossa pattern.",
+    "references": []
+  },
+  {
+    "id": "clippers",
+    "name": "CLIPPERS",
+    "domain": "Adult brain",
+    "family": "Inflammatory & immune",
+    "pattern": "Numerous tiny punctate/curvilinear enhancing foci peppering pons and cerebellar peduncles; typically limited mass effect.",
+    "anatomy": "Pontocerebellar perivascular regions.",
+    "mechanism": "Steroid-responsive inflammatory syndrome with T-cell-predominant perivascular infiltrates; diagnosis of exclusion.",
+    "mimics": "CNS lymphoma; neurosarcoidosis; vasculitis; infection.",
+    "next": "Exclude mimics, CSF/systemic evaluation; biopsy atypical lesions or poor response.",
+    "pearl": "Steroid responsiveness alone does not establish CLIPPERS.",
+    "references": []
+  },
+  {
+    "id": "canavan",
+    "name": "Canavan disease",
+    "domain": "Pediatric brain",
+    "family": "Genetic & metabolic",
+    "pattern": "Diffuse symmetric white-matter T2 hyperintensity including subcortical U-fibers, often with macrocephaly; elevated NAA on MR spectroscopy.",
+    "anatomy": "Cerebral white matter; variable brainstem/cerebellar involvement.",
+    "mechanism": "ASPA deficiency causes impaired N-acetylaspartate metabolism.",
+    "mimics": "MLC; Alexander disease; other leukodystrophies.",
+    "next": "Urine NAA and molecular testing of ASPA.",
+    "pearl": "Macrocephaly with markedly elevated NAA points toward Canavan.",
+    "references": []
+  },
+  {
+    "id": "melanocytoma",
+    "domain": "Spine",
+    "references": [],
+    "name": "Meningeal melanocytoma",
+    "family": "Intradural & CSF flow",
+    "pattern": "Reviewed thoracic T7–T9 intradural extramedullary lesion. Meningeal melanocytic masses may show intrinsic T1 hyperintensity and T2 hypointensity due to melanin.",
+    "anatomy": "T7–T9 intradural extramedullary compartment; leptomeningeal melanocytes. In other cases, posterior fossa or spinal region.",
+    "mechanism": "Melanocytic neoplasm, usually lower grade than melanoma; imaging cannot reliably establish grade.",
+    "mimics": "Melanotic schwannoma; melanoma metastasis; meningioma; hemorrhagic lesion.",
+    "next": "Contrast MRI, staging to exclude extracranial melanoma, histopathology.",
+    "pearl": "T1 bright/T2 dark may suggest melanin, but blood products can mimic it."
+  },
+  {
+    "id": "tumefactive",
+    "name": "Tumefactive demyelination",
+    "domain": "Adult brain",
+    "family": "Inflammatory & immune",
+    "pattern": "Large T2/FLAIR lesion with incomplete open-ring enhancement and often peripheral restricted diffusion.",
+    "anatomy": "Cerebral white matter, sometimes cortex-adjacent.",
+    "mechanism": "Inflammatory demyelination; edema and enhancement reflect active inflammatory margin.",
+    "mimics": "Glioma; lymphoma; abscess; metastasis.",
+    "next": "Clinical and CSF correlation, other brain/spinal lesions, short-interval MRI; biopsy if concern persists.",
+    "pearl": "Open-ring enhancement and the diffusion pattern can favor demyelination but are not absolute.",
+    "references": []
+  },
+  {
+    "id": "longus-colli",
+    "name": "Longus colli calcific tendinitis",
+    "domain": "Head & neck",
+    "family": "Deep neck & inflammation",
+    "pattern": "Amorphous calcification anterior to C1–C2 with smooth retropharyngeal/prevertebral effusion, usually without rim enhancement.",
+    "anatomy": "Superior oblique longus colli tendon and prevertebral space.",
+    "mechanism": "Hydroxyapatite deposition triggers acute sterile inflammation.",
+    "mimics": "Retropharyngeal abscess (rim enhancement, inflammatory nodes); traumatic injury; discitis.",
+    "next": "CT confirmation; clinical assessment to exclude infection if atypical.",
+    "pearl": "Calcification at C1–C2 plus non-rim-enhancing effusion supports sterile tendinitis.",
+    "references": []
+  },
+  {
+    "id": "compressive-myelopathy",
+    "name": "Cervical compressive myelopathy",
+    "domain": "Spine",
+    "family": "Degenerative & compressive",
+    "pattern": "Cord signal at or just below severe stenosis; transverse band-like pancake enhancement may occur.",
+    "anatomy": "Cervical cord at stenotic disc/osteophyte or ligament level.",
+    "mechanism": "Chronic compression and vascular injury cause edema, blood–cord barrier disruption and myelomalacia.",
+    "mimics": "Inflammatory myelitis; intramedullary tumor; infarction.",
+    "next": "Assess compression, cord signal and stability; timely spine referral when symptomatic.",
+    "pearl": "A pancake-like enhancing band at stenosis may mimic inflammatory or neoplastic disease.",
+    "references": []
+  },
+  {
+    "id": "cadasil",
+    "name": "CADASIL",
+    "domain": "Adult brain",
+    "family": "Vascular & venous",
+    "pattern": "Confluent white matter hyperintensity with anterior temporal poles and external capsules; lacunes and microbleeds.",
+    "anatomy": "Deep perforating arterioles and subcortical white matter.",
+    "mechanism": "Autosomal dominant NOTCH3-related small vessel disease.",
+    "mimics": "Sporadic small vessel ischemic disease; multiple sclerosis; CARASIL.",
+    "next": "NOTCH3 testing / genetic counseling; consider clinical migraine and family history.",
+    "pearl": "Anterior temporal pole involvement is especially helpful, but not universally present.",
+    "references": []
+  },
+  {
+    "id": "atrt",
+    "name": "Atypical teratoid/rhabdoid tumor",
+    "domain": "Pediatric brain",
+    "family": "Neoplasms",
+    "pattern": "Young child with heterogeneous solid-cystic posterior fossa tumor, hemorrhage and restricted solid components.",
+    "anatomy": "Posterior fossa or supratentorial sites.",
+    "mechanism": "Aggressive embryonal tumor with SMARCB1/INI1 loss or less often SMARCA4/BRG1 loss.",
+    "mimics": "Medulloblastoma; ependymoma; other embryonal tumors.",
+    "next": "Neuraxis staging and tissue molecular diagnosis; consider rhabdoid predisposition testing.",
+    "pearl": "Age, hemorrhage and heterogeneity raise suspicion, but molecular pathology decides.",
+    "references": []
+  },
+  {
+    "id": "olf",
+    "name": "Thoracic ossification of ligamentum flavum",
+    "domain": "Spine",
+    "family": "Degenerative & compressive",
+    "pattern": "Posterolateral ossified ligamentum flavum causing canal narrowing; CT shows ossification and may show dural ossification signs.",
+    "anatomy": "Posterior thoracic canal, ligamentum flavum and adjacent dura.",
+    "mechanism": "Ectopic endochondral ossification with mechanical cord compression; may coexist with DISH.",
+    "mimics": "Calcified ligament; OPLL (ventral canal); calcified disc; epidural lesion.",
+    "next": "CT for osseous anatomy/dural ossification, MRI for cord injury and surgical evaluation.",
+    "pearl": "Tram-track/comma CT signs can suggest associated dural ossification and operative risk.",
+    "references": []
+  },
+  {
+    "id": "whipple",
+    "name": "CNS Whipple disease",
+    "domain": "Adult brain",
+    "family": "Infectious",
+    "pattern": "Variable midbrain/diencephalic T2 lesions; oculomasticatory myorhythmia is a highly characteristic clinical finding.",
+    "anatomy": "Hypothalamus, midbrain and other CNS regions.",
+    "mechanism": "Tropheryma whipplei infection; may occur without classic GI disease.",
+    "mimics": "Autoimmune encephalitis; neurosarcoidosis; lymphoma; other infections.",
+    "next": "CSF T. whipplei PCR and appropriate systemic tissue testing; infectious disease consultation.",
+    "pearl": "Oculomasticatory myorhythmia in a compatible syndrome is an exceptional diagnostic clue.",
+    "references": []
+  },
+  {
+    "id": "copper",
+    "name": "Copper-deficiency myelopathy",
+    "domain": "Spine",
+    "family": "Metabolic & inflammatory",
+    "pattern": "Symmetric dorsal column T2 hyperintensity, inverted-V on axial MRI, usually without mass or marked expansion.",
+    "anatomy": "Posterior columns, often cervical and thoracic cord.",
+    "mechanism": "Copper deficiency impairs myelin maintenance; risks include gastric surgery and excess zinc.",
+    "mimics": "B12 deficiency; nitrous oxide toxicity; HIV-associated vacuolar myelopathy.",
+    "next": "Serum copper, ceruloplasmin, zinc, B12/MMA and nutritional history.",
+    "pearl": "Imaging resembles subacute combined degeneration; distinguish biochemically.",
+    "references": []
+  },
+  {
+    "id": "middle-ear-net",
+    "name": "Middle ear neuroendocrine tumor",
+    "domain": "Head & neck",
+    "family": "Temporal bone",
+    "pattern": "Enhancing mesotympanic/hypotympanic soft tissue encases ossicles with little or no destructive erosion.",
+    "anatomy": "Middle ear mucosal epithelium, ossicular chain.",
+    "mechanism": "Epithelial neoplasm with neuroendocrine differentiation (MeNET).",
+    "mimics": "Cholesteatoma (restriction, minimal enhancement); glomus tympanicum (promontory and vascularity); inflammatory granulation.",
+    "next": "Temporal bone CT/MRI, audiology, otologic biopsy and staging as indicated.",
+    "pearl": "Encasement of ossicles without aggressive destruction is a useful pattern.",
+    "references": []
+  },
+  {
+    "id": "melas",
+    "name": "MELAS",
+    "domain": "Adult brain",
+    "family": "Genetic & metabolic",
+    "pattern": "Migratory cortical/subcortical lesions crossing vascular boundaries, variable diffusion and perfusion; possible lactate peak.",
+    "anatomy": "Cerebral cortex, frequently posterior territories.",
+    "mechanism": "Mitochondrial dysfunction; commonly MT-TL1 m.3243A>G, with stroke-like episodes not confined to arterial occlusion.",
+    "mimics": "Arterial infarct; encephalitis; seizure-related changes; PRES.",
+    "next": "MR spectroscopy, metabolic and mitochondrial genetic assessment; evaluate systemic manifestations.",
+    "pearl": "A cross-territorial migrating lesion with maternal multisystem history is not a standard stroke.",
+    "references": []
+  },
+  {
+    "id": "lhermitte-duclos",
+    "name": "Lhermitte–Duclos disease",
+    "domain": "Adult brain",
+    "family": "Neoplasms",
+    "pattern": "Expanded cerebellar folia with laminated striated/tigroid T2 signal and usually limited enhancement.",
+    "anatomy": "Cerebellar cortex and folia.",
+    "mechanism": "Dysplastic cerebellar gangliocytoma; adult cases associated with PTEN hamartoma tumor syndrome.",
+    "mimics": "Cerebellar infarct; infiltrative glioma; cerebellitis; medulloblastoma.",
+    "next": "Assess posterior fossa mass effect/hydrocephalus; consider PTEN evaluation and appropriate surveillance.",
+    "pearl": "Preserved and enlarged folial architecture creates a striped pattern.",
+    "references": []
+  },
+  {
+    "id": "neurosarcoid",
+    "name": "Spinal neurosarcoidosis",
+    "domain": "Spine",
+    "family": "Metabolic & inflammatory",
+    "pattern": "Longitudinally extensive cord signal with dorsal subpial and central canal enhancement (trident sign).",
+    "anatomy": "Spinal pia, perivascular regions, central canal, sometimes meninges and roots.",
+    "mechanism": "Noncaseating granulomatous inflammation.",
+    "mimics": "NMOSD; MOGAD; other inflammatory myelitis; infection; lymphoma.",
+    "next": "Chest imaging, systemic evaluation; prefer accessible extracranial biopsy (e.g. EBUS nodes) over cord biopsy.",
+    "pearl": "Dorsal subpial enhancement plus systemic adenopathy raises sarcoidosis.",
+    "references": []
+  },
+  {
+    "id": "fd-abc",
+    "domain": "Head & neck",
+    "references": [],
+    "name": "Fibrous dysplasia with secondary ABC",
+    "family": "Osseous & skull base",
+    "pattern": "Left maxillary lesion with expansile ground-glass blending matrix and a cystic component containing fluid-fluid levels and enhancing septa.",
+    "anatomy": "Left maxilla, expansile intraosseous lesion.",
+    "mechanism": "GNAS-related fibro-osseous lesion with secondary aneurysmal bone cyst-like changes.",
+    "mimics": "Primary ABC; giant cell lesion; telangiectatic osteosarcoma (especially aggressive solid nodular tissue).",
+    "next": "CT matrix and MRI extent; biopsy when imaging is atypical or progressive.",
+    "pearl": "Fluid-fluid levels are nonspecific; identify the underlying lesion by its matrix."
+  },
+  {
+    "id": "labrune",
+    "domain": "Pediatric brain",
+    "references": [],
+    "name": "Labrune syndrome (LCC)",
+    "family": "Genetic & metabolic",
+    "pattern": "9-year-old boy with bilateral leukoencephalopathy, basal ganglia, thalamic and subcortical calcifications and multiple intra-axial cysts with variable peripheral enhancement, edema and mass effect.",
+    "anatomy": "Cerebral white matter and small vessels; deep gray and subcortical calcifications, intra-axial cysts.",
+    "mechanism": "SNORD118-associated cerebral microangiopathy (leukoencephalopathy with calcifications and cysts).",
+    "mimics": "Coats plus (systemic/retinal features); congenital infections; mitochondrial disorders.",
+    "next": "CT for calcification, MRI to characterize cysts, molecular testing; check for systemic findings.",
+    "pearl": "The combination of white matter disease, calcifications and cysts defines the pattern."
+  },
+  {
+    "id": "rasmussen",
+    "name": "Rasmussen encephalitis",
+    "domain": "Pediatric brain",
+    "family": "Inflammatory & immune",
+    "pattern": "Progressive unilateral hemispheric volume loss with ipsilateral caudate atrophy and asymmetric insular/perisylvian FLAIR signal.",
+    "anatomy": "One cerebral hemisphere; cortex, subcortical white matter and basal ganglia.",
+    "mechanism": "T-cell-mediated encephalitis with progressive neuronal injury and gliosis.",
+    "mimics": "Sturge-Weber; hemiconvulsion–hemiplegia–epilepsy; chronic ischemia; peri-ictal changes.",
+    "next": "Video EEG, serial MRI, neuropsychology and epilepsy surgery evaluation.",
+    "pearl": "Refractory focal seizures plus progressive unilateral atrophy are central.",
+    "references": [
+      {
+        "title": "Lancet Neurology: Rasmussen encephalitis review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24457189/"
+      }
+    ]
+  },
+  {
+    "id": "onb",
+    "name": "Esthesioneuroblastoma",
+    "domain": "Head & neck",
+    "family": "Salivary & sinonasal",
+    "pattern": "Superior nasal cavity mass with cribriform plate extension and small marginal cysts at intracranial tumor–brain interface.",
+    "anatomy": "Olfactory cleft, cribriform plate, anterior cranial fossa, lamina papyracea.",
+    "mechanism": "Olfactory neuroepithelial malignancy with regional and distant metastatic potential.",
+    "mimics": "Sinonasal undifferentiated carcinoma; SCC; lymphoma; adenocarcinoma.",
+    "next": "Endoscopic biopsy, extent of orbit/dura/brain invasion and cervical nodal/systemic staging.",
+    "pearl": "Marginal intracranial cysts support but do not prove the diagnosis; beyond sinuses = modified Kadish C absent metastases.",
+    "references": [
+      {
+        "title": "NCBI: esthesioneuroblastoma review",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539694/"
+      }
+    ]
+  },
+  {
+    "id": "vwm",
+    "name": "Vanishing white matter disease",
+    "domain": "Pediatric brain",
+    "family": "Genetic & metabolic",
+    "pattern": "Diffuse white matter rarefaction approaching CSF signal with residual radiating tissue strands; relative preservation of U-fibers.",
+    "anatomy": "Deep cerebral white matter and inner corpus callosum.",
+    "mechanism": "EIF2B1–5-associated disorder of cellular stress response; illness or minor trauma can trigger decline.",
+    "mimics": "MLC (swollen white matter, subcortical cysts); Canavan; other cystic leukodystrophies.",
+    "next": "Molecular testing; correlate stress-triggered deterioration and age of onset.",
+    "pearl": "Rarefaction with CSF-like signal and radiating residual strands is characteristic.",
+    "references": []
+  },
+  {
+    "id": "orbital-cvm",
+    "name": "Orbital cavernous venous malformation",
+    "domain": "Head & neck",
+    "family": "Orbit",
+    "pattern": "Well-circumscribed T2-bright intraconal mass with progressive focal-to-diffuse enhancement and no high-flow voids.",
+    "anatomy": "Intraconal orbit, often lateral; relationship to optic nerve and extraocular muscles.",
+    "mechanism": "Low-flow venous malformation; historically called cavernous hemangioma.",
+    "mimics": "Schwannoma; lymphoma (restriction); venolymphatic malformation (often trans-spatial).",
+    "next": "Contrast orbital MRI including dynamic enhancement when needed; ophthalmologic assessment of optic nerve function.",
+    "pearl": "Progressive filling and well-defined pseudocapsule favor a low-flow orbital venous malformation.",
+    "references": []
+  },
+  {
+    "id": "alexander",
+    "domain": "Adult brain",
+    "references": [
+      {
+        "title": "Practical Neurology: adult Alexander disease",
+        "url": "https://pn.bmj.com/content/early/2025/05/10/pn-2024-004490"
+      }
+    ],
+    "name": "Alexander disease — adult phenotype",
+    "family": "Genetic & metabolic",
+    "pattern": "Disproportionate medullary and upper cervical atrophy with relatively preserved pons (tadpole sign); variable T2 signal/enhancement.",
+    "anatomy": "Medulla, cervical cord, pyramids and inferior cerebellar peduncles.",
+    "mechanism": "GFAP gain-of-function astrocytopathy; Rosenthal fiber accumulation.",
+    "mimics": "MSA-C; spinocerebellar ataxia; inflammatory rhombencephalitis; hypertrophic olivary degeneration.",
+    "next": "GFAP sequencing and neurogenetic consultation.",
+    "pearl": "Do not require frontal white matter disease in an adult: cervicomedullary atrophy is the clue."
+  }
+]
