@@ -457,5 +457,59 @@
     "mimics": "MSA-C; spinocerebellar ataxia; inflammatory rhombencephalitis; hypertrophic olivary degeneration.",
     "next": "GFAP sequencing and neurogenetic consultation.",
     "pearl": "Do not require frontal white matter disease in an adult: cervicomedullary atrophy is the clue."
+  },
+  {
+    "id": "intracochlear-schwannoma",
+    "name": "Intracochlear schwannoma",
+    "domain": "Head & neck",
+    "family": "Temporal bone",
+    "pattern": "Focal filling defect within the normally bright cochlear fluid on heavily T2-weighted MRI, with corresponding focal enhancement on postcontrast T1.",
+    "anatomy": "Within the cochlea, arising from intralabyrinthine cochlear nerve branches; assess extension through the modiolus into the internal auditory canal.",
+    "mechanism": "Benign Schwann-cell neoplasm of the distal vestibulocochlear nerve branches.",
+    "mimics": "Labyrinthitis (typically diffuse enhancement without a discrete mass); labyrinthine fibrosis (T2 fluid signal loss, typically without a discrete enhancing nodule); labyrinthitis ossificans (mineralization on temporal bone CT).",
+    "next": "Dedicated thin-section internal auditory canal MRI with high-resolution 3D T2 and pre/postcontrast T1; audiometry; temporal bone CT if ossification is suspected.",
+    "pearl": "Localize enhancement to a corresponding discrete T2 filling defect; enhancement alone is not specific.",
+    "references": [
+      {
+        "title": "Intralabyrinthine Schwannomas: Imaging Diagnosis and Classification (AJNR)",
+        "url": "https://www.ajnr.org/content/33/1/104"
+      }
+    ]
+  },
+  {
+    "id": "metachromatic-leukodystrophy",
+    "name": "Metachromatic leukodystrophy",
+    "domain": "Pediatric brain",
+    "family": "Genetic & metabolic",
+    "pattern": "Symmetric confluent periventricular and deep cerebral white matter T2 hyperintensity, often involving the corpus callosum, with relative early U-fiber sparing and a tigroid pattern.",
+    "anatomy": "Central and peripheral myelin; relatively spared perivascular myelin creates the tigroid appearance.",
+    "mechanism": "Usually autosomal-recessive ARSA deficiency causing sulfatide accumulation and progressive demyelination; rare saposin B deficiency can cause a similar phenotype.",
+    "mimics": "Krabbe disease (often prominent corticospinal tract involvement); X-linked adrenoleukodystrophy (often posterior callosal involvement with an enhancing advancing edge); other inherited leukodystrophies.",
+    "next": "Leukocyte arylsulfatase A activity, urinary sulfatides and molecular testing of ARSA; consider PSAP testing if indicated; metabolic genetics referral.",
+    "pearl": "A tigroid pattern is suggestive but not specific; low ARSA activity alone is insufficient because pseudodeficiency exists.",
+    "references": [
+      {
+        "title": "Arylsulfatase A Deficiency (GeneReviews)",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1130/"
+      }
+    ]
+  },
+  {
+    "id": "spinal-hemangioblastoma",
+    "name": "Spinal hemangioblastoma",
+    "domain": "Spine",
+    "family": "Neoplasms",
+    "pattern": "Avidly enhancing, often superficial intramedullary nodule, sometimes with serpiginous perimedullary flow voids and a disproportionately long syrinx or cord edema.",
+    "anatomy": "Typically eccentric near the pial surface of the spinal cord; may have an exophytic component.",
+    "mechanism": "Highly vascular CNS neoplasm with stromal tumor cells and abundant capillary network; sporadic or associated with von Hippel–Lindau disease.",
+    "mimics": "Ependymoma (often central, relatively symmetric cord expansion; possible hemosiderin cap); astrocytoma (more infiltrative); vascular malformation (vascular shunt or vessels without a discrete enhancing tumor nodule).",
+    "next": "Contrast-enhanced spinal MRI to define tumor and syrinx; consider brain and entire-spine MRI and clinical/genetic VHL evaluation when indicated; selective angiography for vascular mapping in selected cases.",
+    "pearl": "A tiny intensely enhancing pial nodule with an extensive syrinx should raise strong suspicion for hemangioblastoma.",
+    "references": [
+      {
+        "title": "MR Findings in Spinal Hemangioblastoma: Correlation with Symptoms and with Angiographic and Surgical Findings (AJNR)",
+        "url": "https://www.ajnr.org/content/22/1/206"
+      }
+    ]
   }
 ]
